@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Violence Detection</title>
+</head>
+<body>
+    <h1>Violence Detection Streams</h1>
+
+    {% for index, video in video_files %}
+        <div>
+            <h3>{{ video }}</h3>
+            <img src="{{ url_for('video_feed', index=index) }}" width="600">
+        </div>
+        <hr>
+    {% endfor %}
+
+</body>
+</html>
